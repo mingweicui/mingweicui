@@ -1,19 +1,19 @@
 ## Hi, I'm Mingwei 👋
 
-Independent developer building native medical imaging tools for Apple's spatial computing platform. Doctoral candidate in Biomedical Engineering at Tsinghua University.
+Independent developer building native medical imaging tools for Apple's AR platform. Doctoral candidate in Biomedical Engineering at Tsinghua University.
 
 ### What I'm Building
 
 <table>
 <tr>
-<td width="80"><img src="https://mingweicui.github.io/assets/icon-voxelvision.png" width="64" height="64" style="border-radius:14px"></td>
+<td width="80"><img src="https://mingweicui.github.io/assets/icon-voxelvision.png" width="64" height="64"></td>
 <td>
 <strong>VoxelVision</strong> · <a href="https://apps.apple.com/app/voxelvision/id6762214194">App Store</a> · <a href="https://mingweicui.github.io/voxelvision/">Website</a><br>
-Native spatial DICOM viewer for Apple Vision Pro, iPad, and iPhone. CT / MR / PET / NM modalities with multi-planar reconstruction and oblique slicing.
+Native AR DICOM viewer for Apple Vision Pro, iPad, and iPhone. CT / MR / PET / NM modalities with multi-planar reconstruction and oblique slicing.
 </td>
 </tr>
 <tr>
-<td width="80"><img src="https://mingweicui.github.io/assets/icon-endovision.png" width="64" height="64" style="border-radius:14px"></td>
+<td width="80"><img src="https://mingweicui.github.io/assets/icon-endovision.png" width="64" height="64"></td>
 <td>
 <strong>EndoVision</strong> · Coming soon<br>
 AR-assisted endoscopic intervention, built on the VoxelVision spatial imaging foundation.
