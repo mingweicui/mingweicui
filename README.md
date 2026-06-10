@@ -9,21 +9,21 @@ Independent developer building native medical imaging tools for Apple's AR platf
 <td width="80"><img src="https://mingweicui.github.io/assets/icon-voxelvision.png" width="64" height="64"></td>
 <td>
 <strong>VoxelVision</strong> · <a href="https://apps.apple.com/app/voxelvision/id6762214194">App Store</a> · <a href="https://mingweicui.github.io/voxelvision/">Website</a><br>
-Native AR DICOM viewer for Apple Vision Pro, iPad, and iPhone. CT / MR / PET / NM modalities with multi-planar reconstruction and oblique slicing.
+Native AR medical imaging for Apple Vision Pro, iPad, and iPhone. CT, MR, PET, and NM via DICOM — plus NIfTI and NRRD volumes. Orthogonal MPR & double-oblique MPR with quantitative measurements.
 </td>
 </tr>
 <tr>
 <td width="80"><img src="https://mingweicui.github.io/assets/icon-endovision.png" width="64" height="64"></td>
 <td>
 <strong>EndoVision</strong> · Coming soon<br>
-AR-assisted endoscopic intervention, built on the VoxelVision spatial imaging foundation.
+AR-guided endoscopic intervention assistance, built on the VoxelVision spatial imaging foundation.
 </td>
 </tr>
 </table>
 
 ### Tech Stack
 
-Swift · SwiftUI · Metal · RealityKit · ARKit · visionOS · iPadOS · iOS · Core Data · DICOM
+Swift · SwiftUI · Metal · RealityKit · ARKit · visionOS · iPadOS · iOS · Core Data · DICOM · NIfTI · NRRD
 
 ### Outside of Code
 
