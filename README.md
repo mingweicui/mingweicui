@@ -8,7 +8,7 @@ Independent developer building native medical imaging tools for Apple's AR platf
 <tr>
 <td width="80"><img src="https://mingweicui.github.io/assets/icon-voxelvision.png" width="64" height="64"></td>
 <td>
-<strong>VoxelVision</strong> · <a href="https://apps.apple.com/app/voxelvision/id6762214194">App Store</a> · <a href="https://mingweicui.github.io/voxelvision/">Website</a><br>
+<strong>VoxelVision</strong> · <a href="https://apps.apple.com/app/voxelvision/id6762214194">App Store</a> · <a href="https://voxelvision.app/">Website</a><br>
 Native AR medical imaging for Apple Vision Pro, iPad, and iPhone. CT, MR, PET, and NM via DICOM — plus NIfTI and NRRD volumes. Orthogonal MPR & double-oblique MPR with quantitative measurements.
 </td>
 </tr>
