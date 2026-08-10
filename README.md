@@ -6,14 +6,14 @@ Independent developer building native medical imaging tools for Apple's AR platf
 
 <table>
 <tr>
-<td width="80"><img src="https://mingweicui.github.io/assets/icon-voxelvision.png" width="64" height="64"></td>
+<td width="80"><img src="https://mingweicui.github.io/assets/icon-voxelvision.webp" width="64" height="64"></td>
 <td>
 <strong>VoxelVision</strong> · <a href="https://apps.apple.com/app/voxelvision/id6762214194">App Store</a> · <a href="https://voxelvision.app/">Website</a><br>
 Native AR medical imaging for Apple Vision Pro, iPad, and iPhone. CT, MR, PET, and NM via DICOM — plus NIfTI and NRRD volumes. Orthogonal MPR & double-oblique MPR with quantitative measurements.
 </td>
 </tr>
 <tr>
-<td width="80"><img src="https://mingweicui.github.io/assets/icon-endovision.png" width="64" height="64"></td>
+<td width="80"><img src="https://mingweicui.github.io/assets/icon-endovision.webp" width="64" height="64"></td>
 <td>
 <strong>EndoVision</strong> · Coming soon<br>
 AR-guided endoscopic intervention assistance, built on the VoxelVision spatial imaging foundation.
